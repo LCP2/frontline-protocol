@@ -12,7 +12,7 @@ namespace Claude.Weapons
         [SerializeField] private float explosionForce = 700f;
         [SerializeField] private GameObject explosionEffectPrefab;
         [SerializeField] private AudioClip explosionSound;
-        [SerializeField] private LayerMask damageLayer;
+        [SerializeField] private LayerMask damageLayer = (1 << 6) | (1 << 0); // Enemy + Default
 
         private bool hasExploded;
 

@@ -26,7 +26,7 @@ namespace Claude.Enemy
         [Header("Cover")]
         [SerializeField] private float coverSearchRadius = 15f;
         [SerializeField] private float coverStayTime = 4f;
-        [SerializeField] private LayerMask coverLayer;
+        [SerializeField] private LayerMask coverLayer = 1 << 7; // Cover
 
         [Header("Patrol")]
         [SerializeField] private Transform[] patrolPoints;

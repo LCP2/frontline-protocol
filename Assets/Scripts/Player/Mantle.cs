@@ -10,7 +10,7 @@ namespace Claude.Player
         [SerializeField] private float mantleSpeed = 5f;
         [SerializeField] private float mantleCheckDistance = 1f;
         [SerializeField] private Transform cameraTransform;
-        [SerializeField] private LayerMask mantleLayer;
+        [SerializeField] private LayerMask mantleLayer = (1 << 0) | (1 << 9); // Default + Ground
 
         private CharacterController controller;
         private bool isMantling;

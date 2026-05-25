@@ -5,7 +5,7 @@ namespace Claude.Player
     public class PlayerInteraction : MonoBehaviour
     {
         [SerializeField] private float interactRange = 3f;
-        [SerializeField] private LayerMask interactLayer;
+        [SerializeField] private LayerMask interactLayer = 1 << 8; // Interactable
         [SerializeField] private Transform cameraTransform;
 
         private IInteractable currentInteractable;
