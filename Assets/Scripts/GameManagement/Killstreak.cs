@@ -65,7 +65,7 @@ namespace Claude.GameManagement
             Debug.Log("UAV Active - Enemy positions revealed on minimap");
 
             // Reveal enemies on minimap
-            var enemies = FindObjectsOfType<Enemy.EnemyAI>();
+            var enemies = FindObjectsByType<Enemy.EnemyAI>(FindObjectsSortMode.None);
             foreach (var enemy in enemies)
             {
                 // In full implementation: add minimap icons to enemies
@@ -134,7 +134,7 @@ namespace Claude.GameManagement
                 float elapsed = 0;
                 while (elapsed < helicopterDuration)
                 {
-                    var enemies = FindObjectsOfType<Enemy.EnemyAI>();
+                    var enemies = FindObjectsByType<Enemy.EnemyAI>(FindObjectsSortMode.None);
                     if (enemies.Length > 0)
                     {
                         var target = enemies[Random.Range(0, enemies.Length)];

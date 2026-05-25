@@ -83,7 +83,7 @@ namespace Claude.UI
             PlayerPrefs.SetFloat("Sensitivity", value);
             if (sensitivityValue != null) sensitivityValue.text = value.ToString("F1");
 
-            var player = FindObjectOfType<Player.PlayerController>();
+            var player = FindFirstObjectByType<Player.PlayerController>();
             player?.SetSensitivity(value);
         }
 
