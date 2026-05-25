@@ -62,7 +62,8 @@ namespace Claude.Editor
             var ground = GameObject.Find("Ground");
             if (ground != null)
             {
-                ground.layer = LayerMask.NameToLayer("Ground");
+                int groundLayer = LayerMask.NameToLayer("Ground");
+                if (groundLayer >= 0) ground.layer = groundLayer;
                 var surface = ground.AddComponent<NavMeshSurface>();
                 surface.useGeometry = NavMeshCollectGeometry.PhysicsColliders;
                 surface.BuildNavMesh();
